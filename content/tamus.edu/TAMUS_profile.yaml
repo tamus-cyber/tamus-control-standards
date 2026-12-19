@@ -2,7 +2,7 @@
 profile:
   metadata:
     title: Texas A&M University System Security Control Standards Catalog
-    version: "2.2.3"
+    version: "2.3"
     oscal-version: 1.1.2
     roles:
       - id: prepared-by
@@ -97,9 +97,9 @@ profile:
           - organization-defined automated mechanisms
     alters:
       - control-id: ac-2.7
-        adds: 
+        adds:
           - position: ending
-            props: 
+            props:
               - ns: "https://cyber.tamus.edu/ns/oscal"
                 name: tamus_baseline
                 value: MODERATE
@@ -109,7 +109,7 @@ profile:
       - control-id: ac-3
         adds:
           - position: ending
-            links: 
+            links:
               - href: "#8bbc6ce8-5f6b-4117-80d8-6a4274928090"
                 rel: reference
       - control-id: ac-3.7
@@ -208,7 +208,7 @@ profile:
                   The Texas A&M University System will incorporate insider threat training into [[TrainTraq Course
                   3001](#ea9e850e-6a92-4f8b-b244-b4d4fbe97bf0)], Information Security Awareness.
       - control-id: at-2.3
-        adds: 
+        adds:
           - position: ending
             links:
               - href: "#ea9e850e-6a92-4f8b-b244-b4d4fbe97bf0"
@@ -239,7 +239,7 @@ profile:
         adds:
           - position: before
             by-id: at-3_gdn
-            parts: 
+            parts:
               - id: at-3_tamus_smt
                 ns: "https://cyber.tamus.edu/ns/oscal"
                 name: tamus_implementation

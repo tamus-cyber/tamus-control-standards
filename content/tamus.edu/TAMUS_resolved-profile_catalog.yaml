@@ -1,9 +1,9 @@
 catalog:
-  uuid: 040b992e-3cbb-4efe-8b4a-f7ea798512be
+  uuid: f2798e96-f7b7-433c-82bc-5126a8f7cf06
   metadata:
     title: Texas A&M University System Security Control Standards Catalog
-    last-modified: 2026-12-19 14:45:56.124677+00:00
-    version: 2.2.3
+    last-modified: 2026-12-19 14:51:39.093802+00:00
+    version: '2.3'
     oscal-version: 1.2.3
     props:
     - name: resolution-tool

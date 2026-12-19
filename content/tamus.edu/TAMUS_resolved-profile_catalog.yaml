@@ -1,10 +1,10 @@
 catalog:
-  uuid: bfe0c44c-d948-4b43-8a85-a2c81121cfe8
+  uuid: 040b992e-3cbb-4efe-8b4a-f7ea798512be
   metadata:
     title: Texas A&M University System Security Control Standards Catalog
-    last-modified: 2026-07-22 23:08:59.599269+00:00
+    last-modified: 2026-12-19 14:45:56.124677+00:00
     version: 2.2.3
-    oscal-version: 1.2.2
+    oscal-version: 1.2.3
     props:
     - name: resolution-tool
       value: libOSCAL-Java
@@ -136,13 +136,13 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_privacy_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 'true'
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#27847491-5ce1-4f6a-a1e4-9e483782f0ef'
@@ -680,10 +680,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: organization
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#2956e175-f674-43f4-b1b9-e074ad9fc39c'
@@ -1704,10 +1704,10 @@ catalog:
           ns: http://csrc.nist.gov/ns/rmf
           value: system
         - name: tx_baseline
-          ns: http://dir.texas.gov/ns/oscal
+          ns: http://txcc.texas.gov/ns/oscal
           value: MODERATE
         - name: tx_required_by
-          ns: http://dir.texas.gov/ns/oscal
+          ns: http://txcc.texas.gov/ns/oscal
           value: 2024-11-18
         links:
         - href: '#ac-2'
@@ -3261,10 +3261,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: system
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-01-20
       links:
       - href: '#18e71fec-c6fd-475a-925a-5d8495cf8455'
@@ -10806,10 +10806,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: organization
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: MODERATE
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#ac-2'
@@ -10987,10 +10987,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: organization
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: MODERATE
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#ac-2'
@@ -11025,7 +11025,7 @@ catalog:
           accomplish assigned organizational tasks.
       - id: ac-6_tx_smt
         name: tx_implementation
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         prose: Confidential information shall be accessible only to authorized users.
           An information file or record containing any confidential information shall
           be identified, documented, and protected in its entirety. Information resources
@@ -12630,10 +12630,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: system
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#737513fa-6758-403f-831d-5ddab5e23cb3'
@@ -12671,7 +12671,7 @@ catalog:
             number of unsuccessful attempts is exceeded.'
       - id: ac-7_tx_smt
         name: tx_implementation
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         parts:
         - id: ac-7_tx_smt.1
           name: item
@@ -13381,10 +13381,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: system
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-01-20
       links:
       - href: '#ac-14'
@@ -15224,10 +15224,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: organization
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-01-20
       links:
       - href: '#ac-8'
@@ -17912,10 +17912,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: organization
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#83b9d63b-66b1-467c-9f3b-3a0b108771e9'
@@ -19123,10 +19123,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: organization
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#25e3e57b-dc2f-4934-af9b-050b020c6f0e'
@@ -19179,7 +19179,7 @@ catalog:
             such connections.
       - id: ac-18_tx_smt
         name: tx_implementation
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         prose: 'State agencies shall establish the requirements and security restrictions
           for installing or providing access to the state agency''s information resources
           systems. The wireless policy shall address the following topic areas:'
@@ -19904,10 +19904,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: organization
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#42e37e51-7cc0-4ffa-81c9-0ac942da7e99'
@@ -19980,7 +19980,7 @@ catalog:
           prose: Authorize the connection of mobile devices to organizational systems.
       - id: ac-19_tx_smt
         name: tx_implementation
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         prose: State organizations shall establish usage restrictions, configuration
           requirements, connection requirements, and implementation guidance for organization-controlled
           mobile devices, whether owned by the state organization or the employee.
@@ -20733,10 +20733,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: organization
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#628d22a1-6a11-4784-bc59-5cd9497b5445'
@@ -20799,7 +20799,7 @@ catalog:
           prose: 'Prohibit the use of {{ insert: param, ac-20_odp.04 }}.'
       - id: ac-20_tx_smt
         name: tx_implementation
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         prose: Each state agency entering into or renewing a contract with a vendor
           authorized to access, transmit, use, or store data for the agency shall
           include a provision in the contract requiring the vendor to meet the security
@@ -22104,10 +22104,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: organization
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-01-20
       links:
       - href: '#18e71fec-c6fd-475a-925a-5d8495cf8455'
@@ -23226,13 +23226,13 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_privacy_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 'true'
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#27847491-5ce1-4f6a-a1e4-9e483782f0ef'
@@ -23253,7 +23253,7 @@ catalog:
         rel: related
       - href: '#si-12'
         rel: related
-      - href: '#fb6e0926-a42a-4558-8067-b4095284bea8'
+      - href: '#4eccbedb-6b3b-459a-b274-c353490880a0'
         rel: reference
       - href: '#df55a68e-ee2f-46e5-9f42-1b5889a933ce'
         rel: reference
@@ -23773,13 +23773,13 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_privacy_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 'true'
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       - name: tamus_control_type
         ns: https://cyber.tamus.edu/ns/oscal
@@ -23834,9 +23834,9 @@ catalog:
         rel: related
       - href: '#4eccbedb-6b3b-459a-b274-c353490880a0'
         rel: reference
-      - href: '#fb6e0926-a42a-4558-8067-b4095284bea8'
+      - href: '#d04f1ad2-491b-4af4-99bf-58ae3d939ce4'
         rel: reference
-      - href: '#61919092-3ef9-489b-b23e-277a0203df2f'
+      - href: '#fb6e0926-a42a-4558-8067-b4095284bea8'
         rel: reference
       - href: '#222e06f0-2123-491d-98ad-bedeae9e8f13'
         rel: reference
@@ -23891,9 +23891,9 @@ catalog:
             or breaches into literacy training and awareness techniques.
       - id: at-2_tx_smt
         name: tx_implementation
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         prose: Security awareness training shall be delivered in accordance with Texas
-          Government Code Section 2063.103.
+          Government Code Section 2063.102.
       - id: at-2_tamus_smt
         name: tamus_implementation
         ns: https://cyber.tamus.edu/ns/oscal
@@ -24300,10 +24300,10 @@ catalog:
           ns: http://csrc.nist.gov/ns/rmf
           value: 'true'
         - name: tx_baseline
-          ns: http://dir.texas.gov/ns/oscal
+          ns: http://txcc.texas.gov/ns/oscal
           value: LOW
         - name: tx_required_by
-          ns: http://dir.texas.gov/ns/oscal
+          ns: http://txcc.texas.gov/ns/oscal
           value: 2024-11-18
         - name: tamus_control_type
           ns: https://cyber.tamus.edu/ns/oscal
@@ -25006,13 +25006,13 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_privacy_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 'true'
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#27847491-5ce1-4f6a-a1e4-9e483782f0ef'
@@ -25067,9 +25067,9 @@ catalog:
         rel: related
       - href: '#4eccbedb-6b3b-459a-b274-c353490880a0'
         rel: reference
-      - href: '#fb6e0926-a42a-4558-8067-b4095284bea8'
+      - href: '#d04f1ad2-491b-4af4-99bf-58ae3d939ce4'
         rel: reference
-      - href: '#61919092-3ef9-489b-b23e-277a0203df2f'
+      - href: '#fb6e0926-a42a-4558-8067-b4095284bea8'
         rel: reference
       parts:
       - id: at-3_smt
@@ -25113,9 +25113,9 @@ catalog:
             or breaches into role-based training.
       - id: at-3_tx_smt
         name: tx_implementation
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         prose: Security awareness training shall be delivered in accordance with Texas
-          Government Code Section 2063.103.
+          Government Code Section 2063.102.
       - id: at-3_tamus_smt
         name: tamus_implementation
         ns: https://cyber.tamus.edu/ns/oscal
@@ -25956,13 +25956,13 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_privacy_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 'true'
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       - name: tamus_control_type
         ns: https://cyber.tamus.edu/ns/oscal
@@ -25987,9 +25987,9 @@ catalog:
         rel: related
       - href: '#4eccbedb-6b3b-459a-b274-c353490880a0'
         rel: reference
-      - href: '#fb6e0926-a42a-4558-8067-b4095284bea8'
+      - href: '#d04f1ad2-491b-4af4-99bf-58ae3d939ce4'
         rel: reference
-      - href: '#61919092-3ef9-489b-b23e-277a0203df2f'
+      - href: '#fb6e0926-a42a-4558-8067-b4095284bea8'
         rel: reference
       - href: '#ea9e850e-6a92-4f8b-b244-b4d4fbe97bf0'
         rel: reference
@@ -26393,13 +26393,13 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_privacy_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 'true'
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#c7ac44e8-10db-4b64-b2b9-9e32ec1efed0'
@@ -26880,13 +26880,13 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: organization
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_privacy_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 'true'
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#27847491-5ce1-4f6a-a1e4-9e483782f0ef'
@@ -27006,7 +27006,7 @@ catalog:
             param, au-02_odp.04 }}.'
       - id: au-2_tx_smt
         name: tx_implementation
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         parts:
         - id: au-2_tx_smt.1
           name: item
@@ -27321,10 +27321,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: system
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-01-20
       links:
       - href: '#27847491-5ce1-4f6a-a1e4-9e483782f0ef'
@@ -27864,10 +27864,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: system
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#au-2'
@@ -28176,10 +28176,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: system
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#au-2'
@@ -29065,10 +29065,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#cfdb1858-c473-46b3-89f9-a700308d0be2'
@@ -30725,10 +30725,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: system
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#au-3'
@@ -30937,10 +30937,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: system
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#678e3d6c-150b-4393-aec5-6e3481eb1e00'
@@ -32869,13 +32869,13 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: organization
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_privacy_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 'true'
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#27847491-5ce1-4f6a-a1e4-9e483782f0ef'
@@ -33155,10 +33155,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: system
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#ac-6'
@@ -35702,13 +35702,13 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_privacy_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 'true'
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#27847491-5ce1-4f6a-a1e4-9e483782f0ef'
@@ -36184,13 +36184,13 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_privacy_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 'true'
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#27847491-5ce1-4f6a-a1e4-9e483782f0ef'
@@ -36314,7 +36314,7 @@ catalog:
             ca-02_odp.02 }}.'
       - id: ca-2_tx_smt
         name: tx_implementation
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         prose: Control assessments shall be conducted at least biennially.
       - id: ca-2_gdn
         name: guidance
@@ -37140,10 +37140,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#27847491-5ce1-4f6a-a1e4-9e483782f0ef'
@@ -37204,7 +37204,7 @@ catalog:
             }}.'
       - id: ca-3_tx_smt
         name: tx_implementation
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         prose: Information resources assigned from or shared between one state agency
           to another or from or between a state agency to a third-party shall be protected
           in accordance with the conditions imposed by the providing state agency
@@ -37898,13 +37898,13 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_privacy_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 'true'
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-01-20
       links:
       - href: '#27847491-5ce1-4f6a-a1e4-9e483782f0ef'
@@ -38212,13 +38212,13 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_privacy_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 'true'
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#27847491-5ce1-4f6a-a1e4-9e483782f0ef'
@@ -38295,7 +38295,7 @@ catalog:
           prose: 'Update the authorizations {{ insert: param, ca-06_odp }}.'
       - id: ca-6_tx_smt
         name: tx_implementation
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         prose: The state organization authorizes the information system for processing
           before operations or when there is a significant change to the system. A
           senior organizational official, or their delegate, approves the authorization.
@@ -38843,13 +38843,13 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_privacy_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 'true'
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#27847491-5ce1-4f6a-a1e4-9e483782f0ef'
@@ -39620,13 +39620,13 @@ catalog:
           ns: http://csrc.nist.gov/ns/rmf
           value: 'true'
         - name: tx_baseline
-          ns: http://dir.texas.gov/ns/oscal
+          ns: http://txcc.texas.gov/ns/oscal
           value: LOW
         - name: tx_privacy_baseline
-          ns: http://dir.texas.gov/ns/oscal
+          ns: http://txcc.texas.gov/ns/oscal
           value: 'true'
         - name: tx_required_by
-          ns: http://dir.texas.gov/ns/oscal
+          ns: http://txcc.texas.gov/ns/oscal
           value: 2023-07-20
         links:
         - href: '#ca-7'
@@ -40130,10 +40130,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: HIGH
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#ra-5'
@@ -40155,7 +40155,7 @@ catalog:
           insert: param, ca-08_odp.02 }}.'
       - id: ca-8_tx_smt
         name: tx_implementation
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         prose: 'Section 2063.405(a)(2), Government Code, requires each state agency
           implementing an Internet website or
 
@@ -40738,10 +40738,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#0f66be67-85e7-4ca6-bd19-39453e9f4394'
@@ -41247,13 +41247,13 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_privacy_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 'true'
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#27847491-5ce1-4f6a-a1e4-9e483782f0ef'
@@ -41720,10 +41720,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#0f66be67-85e7-4ca6-bd19-39453e9f4394'
@@ -42773,10 +42773,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: MODERATE
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2024-11-18
       links:
       - href: '#0f66be67-85e7-4ca6-bd19-39453e9f4394'
@@ -42886,7 +42886,7 @@ catalog:
             insert: param, cm-03_odp.03 }}.'
       - id: cm-3_tx_smt
         name: tx_implementation
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         prose: All security-related information resources changes shall be approved
           by the information owner (or designee) through a change control process.
       - id: cm-3_tamus_smt
@@ -44480,13 +44480,13 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_privacy_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 'true'
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#20db4e66-e257-450c-b2e4-2bb9a62a2c88'
@@ -45140,10 +45140,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: organization
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#678e3d6c-150b-4393-aec5-6e3481eb1e00'
@@ -46162,10 +46162,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: system
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#4895b4cd-34c5-4667-bf8a-27d443c12047'
@@ -47010,10 +47010,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: system
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#678e3d6c-150b-4393-aec5-6e3481eb1e00'
@@ -49084,10 +49084,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#27847491-5ce1-4f6a-a1e4-9e483782f0ef'
@@ -51320,10 +51320,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: organization
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-01-20
       links:
       - href: '#ac-17'
@@ -51705,10 +51705,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: organization
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-01-20
       links:
       - href: '#ac-3'
@@ -53225,10 +53225,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#c7ac44e8-10db-4b64-b2b9-9e32ec1efed0'
@@ -53752,10 +53752,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: organization
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#bc39f179-c735-4da2-b7a7-b2b622119755'
@@ -53925,7 +53925,7 @@ catalog:
           prose: Protect the contingency plan from unauthorized disclosure and modification.
       - id: cp-2_tx_smt
         name: tx_implementation
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         prose: State agencies shall maintain written Continuity of Operations Plans
           in compliance with Section 412.054, Labor Code that address information
           resources so that the effects of a disaster will be minimized and the state
@@ -55403,10 +55403,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#511f6832-23ca-49a3-8c0f-ce493373cab8'
@@ -55915,10 +55915,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-01-20
       links:
       - href: '#628d22a1-6a11-4784-bc59-5cd9497b5445'
@@ -55977,7 +55977,7 @@ catalog:
           prose: Initiate corrective actions, if needed.
       - id: cp-4_tx_smt
         name: tx_implementation
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         prose: Each state organization's written disaster recovery plan will include
           provisions for annual testing.
       - id: cp-4_gdn
@@ -56847,10 +56847,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: organization
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: MODERATE
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-01-20
       links:
       - href: '#bc39f179-c735-4da2-b7a7-b2b622119755'
@@ -56895,7 +56895,7 @@ catalog:
             to that of the primary site.
       - id: cp-6_tx_smt
         name: tx_implementation
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         prose: Mission critical information shall be backed up on a scheduled basis
           consistent with agency recovery point objectives and stored in a manner
           logically and physically segmented from the production environment accessible
@@ -57430,13 +57430,13 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: organization
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: MODERATE
       - name: tx_new_requirement
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 'true'
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2027-02-28
       links:
       - href: '#bc39f179-c735-4da2-b7a7-b2b622119755'
@@ -58255,10 +58255,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: organization
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: MODERATE
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2024-11-18
       links:
       - href: '#bc39f179-c735-4da2-b7a7-b2b622119755'
@@ -59162,10 +59162,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: organization
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#678e3d6c-150b-4393-aec5-6e3481eb1e00'
@@ -59570,13 +59570,13 @@ catalog:
           ns: http://csrc.nist.gov/ns/rmf
           value: organization
         - name: tx_baseline
-          ns: http://dir.texas.gov/ns/oscal
+          ns: http://txcc.texas.gov/ns/oscal
           value: HIGH
         - name: tx_new_requirement
-          ns: http://dir.texas.gov/ns/oscal
+          ns: http://txcc.texas.gov/ns/oscal
           value: 'true'
         - name: tx_required_by
-          ns: http://dir.texas.gov/ns/oscal
+          ns: http://txcc.texas.gov/ns/oscal
           value: 2027-02-28
         links:
         - href: '#cp-9'
@@ -59714,13 +59714,13 @@ catalog:
           ns: http://csrc.nist.gov/ns/rmf
           value: organization
         - name: tx_baseline
-          ns: http://dir.texas.gov/ns/oscal
+          ns: http://txcc.texas.gov/ns/oscal
           value: HIGH
         - name: tx_new_requirement
-          ns: http://dir.texas.gov/ns/oscal
+          ns: http://txcc.texas.gov/ns/oscal
           value: 'true'
         - name: tx_required_by
-          ns: http://dir.texas.gov/ns/oscal
+          ns: http://txcc.texas.gov/ns/oscal
           value: 2027-02-28
         links:
         - href: '#cp-9'
@@ -60450,10 +60450,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: organization
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#bc39f179-c735-4da2-b7a7-b2b622119755'
@@ -61054,7 +61054,7 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: organization
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#cp-2'
@@ -61597,10 +61597,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#27847491-5ce1-4f6a-a1e4-9e483782f0ef'
@@ -62054,10 +62054,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: system
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-01-20
       links:
       - href: '#678e3d6c-150b-4393-aec5-6e3481eb1e00'
@@ -62137,7 +62137,7 @@ catalog:
           that unique identification with processes acting on behalf of those users.
       - id: ia-2_tx_smt
         name: tx_implementation
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         prose: Each user of information resources shall be assigned a unique identifier
           except for situations where risk analysis demonstrates no need for individual
           accountability of users. User identification shall be authenticated before
@@ -62296,10 +62296,10 @@ catalog:
           ns: http://csrc.nist.gov/ns/rmf
           value: system
         - name: tx_baseline
-          ns: http://dir.texas.gov/ns/oscal
+          ns: http://txcc.texas.gov/ns/oscal
           value: LOW
         - name: tx_required_by
-          ns: http://dir.texas.gov/ns/oscal
+          ns: http://txcc.texas.gov/ns/oscal
           value: 2024-11-18
         links:
         - href: '#ia-2'
@@ -62429,10 +62429,10 @@ catalog:
           ns: http://csrc.nist.gov/ns/rmf
           value: system
         - name: tx_baseline
-          ns: http://dir.texas.gov/ns/oscal
+          ns: http://txcc.texas.gov/ns/oscal
           value: LOW
         - name: tx_required_by
-          ns: http://dir.texas.gov/ns/oscal
+          ns: http://txcc.texas.gov/ns/oscal
           value: 2023-07-20
         links:
         - href: '#ia-2'
@@ -64208,10 +64208,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: organization
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#7ba1d91c-3934-4d5a-8532-b32f864ad34c'
@@ -65220,10 +65220,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: system
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#678e3d6c-150b-4393-aec5-6e3481eb1e00'
@@ -65619,10 +65619,10 @@ catalog:
           ns: http://csrc.nist.gov/ns/rmf
           value: system
         - name: tx_baseline
-          ns: http://dir.texas.gov/ns/oscal
+          ns: http://txcc.texas.gov/ns/oscal
           value: LOW
         - name: tx_required_by
-          ns: http://dir.texas.gov/ns/oscal
+          ns: http://txcc.texas.gov/ns/oscal
           value: 2024-11-18
         links:
         - href: '#ia-5'
@@ -67819,10 +67819,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: system
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-01-20
       links:
       - href: '#ac-3'
@@ -67937,10 +67937,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: system
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-01-20
       links:
       - href: '#678e3d6c-150b-4393-aec5-6e3481eb1e00'
@@ -68061,10 +68061,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: system
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-01-20
       links:
       - href: '#27847491-5ce1-4f6a-a1e4-9e483782f0ef'
@@ -68120,7 +68120,7 @@ catalog:
           acting on behalf of non-organizational users.
       - id: ia-8_tx_smt
         name: tx_implementation
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         prose: Each user of information resources shall be assigned a unique identifier
           except for situations where risk analysis demonstrates no need for individual
           accountability of users. User identification shall be authenticated before
@@ -69347,10 +69347,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: system
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#ac-3'
@@ -71295,13 +71295,13 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_privacy_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 'true'
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#27847491-5ce1-4f6a-a1e4-9e483782f0ef'
@@ -71400,7 +71400,7 @@ catalog:
               insert: param, ir-01_odp.08 }}.'
       - id: ir-1_tx_smt
         name: tx_implementation
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         prose: Incident response policies and procedures shall be reviewed and updated
           at least every two years.
       - id: ir-1_gdn
@@ -71788,13 +71788,13 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_privacy_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 'true'
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#5f4705ac-8d17-438c-b23a-ac7f12362ae4'
@@ -71857,7 +71857,7 @@ catalog:
             param, ir-02_odp.03 }} and following {{ insert: param, ir-02_odp.04 }}.'
       - id: ir-2_tx_smt
         name: tx_implementation
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         prose: The state agency shall train personnel in their incident response roles
           and responsibilities with respect to the information system and provides
           training at least annually.
@@ -72429,13 +72429,13 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: MODERATE
       - name: tx_privacy_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 'true'
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#27847491-5ce1-4f6a-a1e4-9e483782f0ef'
@@ -72464,7 +72464,7 @@ catalog:
           param, ir-03_odp.02 }}.'
       - id: ir-3_tx_smt
         name: tx_implementation
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         prose: 'Testing includes, but is not limited to the use of checklists, walk-through
           or tabletop exercises, and
 
@@ -73105,13 +73105,13 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: organization
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_privacy_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 'true'
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       - name: tamus_control_type
         ns: https://cyber.tamus.edu/ns/oscal
@@ -75559,13 +75559,13 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_privacy_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 'true'
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       - name: tamus_control_type
         ns: https://cyber.tamus.edu/ns/oscal
@@ -75926,13 +75926,13 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: organization
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_privacy_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 'true'
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#4ff10ed3-d8fe-4246-99e3-443045e27482'
@@ -75983,7 +75983,7 @@ catalog:
           prose: 'Report incident information to {{ insert: param, ir-06_odp.02 }}.'
       - id: ir-6_tx_smt
         name: tx_implementation
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         prose: Reporting of security incidents and the investigation and restoration
           of operations following a security incident assessed to involve suspected
           criminal activity shall comply with 1 Texas Administrative Code Section
@@ -76497,13 +76497,13 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: organization
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_privacy_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 'true'
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#27847491-5ce1-4f6a-a1e4-9e483782f0ef'
@@ -76995,13 +76995,13 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: organization
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_privacy_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 'true'
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#27847491-5ce1-4f6a-a1e4-9e483782f0ef'
@@ -77144,7 +77144,7 @@ catalog:
             modification.
       - id: ir-8_tx_smt
         name: tx_implementation
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         prose: State agencies shall assess the significance of a security incident
           based upon the business impact on the affected resources and the current
           and potential technical effect of the incident, e.g., loss of revenue, productivity,
@@ -77681,7 +77681,7 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: organization
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#cp-2'
@@ -78421,10 +78421,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#27847491-5ce1-4f6a-a1e4-9e483782f0ef'
@@ -78889,10 +78889,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: organization
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#27847491-5ce1-4f6a-a1e4-9e483782f0ef'
@@ -80438,10 +80438,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: organization
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#678e3d6c-150b-4393-aec5-6e3481eb1e00'
@@ -81895,10 +81895,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: organization
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-01-20
       links:
       - href: '#ac-2'
@@ -83692,13 +83692,13 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_privacy_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 'true'
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#27847491-5ce1-4f6a-a1e4-9e483782f0ef'
@@ -84180,10 +84180,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: organization
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-01-20
       links:
       - href: '#27847491-5ce1-4f6a-a1e4-9e483782f0ef'
@@ -85688,13 +85688,13 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: organization
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_privacy_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 'true'
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#91f992fb-f668-4c91-a50f-0f05b95ccee3'
@@ -85950,10 +85950,10 @@ catalog:
           ns: http://csrc.nist.gov/ns/rmf
           value: organization
         - name: tx_baseline
-          ns: http://dir.texas.gov/ns/oscal
+          ns: http://txcc.texas.gov/ns/oscal
           value: HIGH
         - name: tx_required_by
-          ns: http://dir.texas.gov/ns/oscal
+          ns: http://txcc.texas.gov/ns/oscal
           value: 2024-11-18
         links:
         - href: '#mp-6'
@@ -85965,10 +85965,10 @@ catalog:
             disposal actions.
         - id: mp-6.1_tx_smt
           name: tx_implementation
-          ns: http://dir.texas.gov/ns/oscal
+          ns: http://txcc.texas.gov/ns/oscal
           prose: 'State agencies shall keep a record documenting the removal and completion
-            of sanitization of the media that stored confidential information with
-            the following information:'
+            of sanitization of media that stored confidential information with the
+            following information:'
           parts:
           - id: mp-6.1_tx_smt.1
             name: item
@@ -86863,10 +86863,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: organization
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#628d22a1-6a11-4784-bc59-5cd9497b5445'
@@ -88055,10 +88055,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#c7ac44e8-10db-4b64-b2b9-9e32ec1efed0'
@@ -88153,7 +88153,7 @@ catalog:
               insert: param, pe-01_odp.08 }}.'
       - id: pe-1_tx_smt
         name: tx_implementation
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         prose: The agency shall train designated employees on environmental control
           procedures, monitoring, and equipment in case of emergencies or equipment
           problems.
@@ -88512,10 +88512,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: organization
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-01-20
       links:
       - href: '#7ba1d91c-3934-4d5a-8532-b32f864ad34c'
@@ -89267,10 +89267,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: organization
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#7ba1d91c-3934-4d5a-8532-b32f864ad34c'
@@ -91046,10 +91046,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-01-20
       links:
       - href: '#au-2'
@@ -92017,10 +92017,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#pe-2'
@@ -93468,10 +93468,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: organization
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-01-20
       links:
       - href: '#cp-2'
@@ -93725,10 +93725,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: organization
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-01-20
       links:
       - href: '#at-3'
@@ -94486,10 +94486,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: organization
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#at-3'
@@ -94888,10 +94888,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: organization
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-01-20
       links:
       - href: '#at-3'
@@ -95220,10 +95220,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: organization
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#cm-3'
@@ -95442,10 +95442,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: organization
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: MODERATE
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#83b9d63b-66b1-467c-9f3b-3a0b108771e9'
@@ -96806,13 +96806,13 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_privacy_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 'true'
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#27847491-5ce1-4f6a-a1e4-9e483782f0ef'
@@ -96909,7 +96909,7 @@ catalog:
               insert: param, pl-01_odp.08 }}.'
       - id: pl-1_tx_smt
         name: tx_implementation
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         prose: The state agency information security officer reports annually on state
           agency information security program in compliance with 1 Texas Administrative
           Code Section 477.73(a).
@@ -97283,13 +97283,13 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_privacy_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 'true'
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#27847491-5ce1-4f6a-a1e4-9e483782f0ef'
@@ -98418,13 +98418,13 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_privacy_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 'true'
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#27847491-5ce1-4f6a-a1e4-9e483782f0ef'
@@ -98471,7 +98471,7 @@ catalog:
         rel: related
       - href: '#cc2b2eb0-aab0-4398-a8d6-ea7ba4533e60'
         rel: reference
-      - href: '#fb6e0926-a42a-4558-8067-b4095284bea8'
+      - href: '#d04f1ad2-491b-4af4-99bf-58ae3d939ce4'
         rel: reference
       - href: '#a444439a-d0c7-4d93-b98d-3eeb506f2a1e'
         rel: reference
@@ -98512,7 +98512,7 @@ catalog:
             }}.'
       - id: pl-4_tx_smt
         name: tx_implementation
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         prose: All authorized users (including, but not limited to, state agency personnel,
           temporary employees, and employees of independent contractors) of the state
           agency’s information resources shall formally acknowledge that they will
@@ -98715,13 +98715,13 @@ catalog:
           ns: http://csrc.nist.gov/ns/rmf
           value: 'true'
         - name: tx_baseline
-          ns: http://dir.texas.gov/ns/oscal
+          ns: http://txcc.texas.gov/ns/oscal
           value: LOW
         - name: tx_privacy_baseline
-          ns: http://dir.texas.gov/ns/oscal
+          ns: http://txcc.texas.gov/ns/oscal
           value: 'true'
         - name: tx_required_by
-          ns: http://dir.texas.gov/ns/oscal
+          ns: http://txcc.texas.gov/ns/oscal
           value: 2024-11-18
         links:
         - href: '#pl-4'
@@ -100092,10 +100092,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: organization
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2024-11-18
       links:
       - href: '#628d22a1-6a11-4784-bc59-5cd9497b5445'
@@ -100136,7 +100136,7 @@ catalog:
         prose: Select a control baseline for the system.
       - id: pl-10_tx_smt
         name: tx_implementation
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         prose: 'The default baseline for an information system shall be the controls
           contained in the Security Controls Catalog.
 
@@ -100147,7 +100147,7 @@ catalog:
           information resources, and applications within or under the supervision
           of that state agency that are
 
-          more stringent than the standards the department prescribes under this section
+          more stringent than the standards the agency prescribes under this section
           if the more stringent
 
           standards:'
@@ -100157,8 +100157,7 @@ catalog:
           props:
           - name: label
             value: (1)
-          prose: contain at least the applicable standards issued by the department;
-            and/or
+          prose: contain at least the applicable standards issued by the agency; and/or
         - id: pl-10_tx_smt.2
           name: item
           props:
@@ -100317,10 +100316,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: organization
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2024-11-18
       links:
       - href: '#628d22a1-6a11-4784-bc59-5cd9497b5445'
@@ -100362,11 +100361,11 @@ catalog:
           actions.
       - id: pl-11_tx_smt
         name: tx_implementation
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         prose: 'The agency head may employ standards for the cost-effective information
           security of information, information resources, and applications within
           or under the supervision of that state agency that are more stringent than
-          the standards the department prescribes under this section if the more stringent
+          the standards the agency prescribes under this section if the more stringent
           standards:'
         parts:
         - id: pl-11_tx_smt.1
@@ -100374,8 +100373,7 @@ catalog:
           props:
           - name: label
             value: (1)
-          prose: contain at least the applicable standards issued by the department;
-            and/or
+          prose: contain at least the applicable standards issued by the agency; and/or
         - id: pl-11_tx_smt.2
           name: item
           props:
@@ -100578,7 +100576,7 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: organization
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#0c67b2a9-bede-43d2-b86d-5f35b8be36e9'
@@ -101023,7 +101021,7 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: organization
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#81c44706-0227-4258-a920-620a4d259990'
@@ -101046,7 +101044,7 @@ catalog:
           information security program.
       - id: pm-2_tx_smt
         name: tx_implementation
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         prose: The Information Security Officer is charged with the responsibilities
           enumerated in Section 2063.401, Government Code and 1 Texas Administrative
           Code Section 477.71.
@@ -101187,10 +101185,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: organization
       - name: tx_privacy_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 'true'
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#27847491-5ce1-4f6a-a1e4-9e483782f0ef'
@@ -101438,10 +101436,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: organization
       - name: tx_privacy_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 'true'
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#18e71fec-c6fd-475a-925a-5d8495cf8455'
@@ -101845,7 +101843,7 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: organization
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#27847491-5ce1-4f6a-a1e4-9e483782f0ef'
@@ -101867,7 +101865,7 @@ catalog:
           organizational systems.'
       - id: pm-5_tx_smt
         name: tx_implementation
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         prose: Agencies shall update system inventories at least every two years.
       - id: pm-5_tamus_smt
         name: tamus_implementation
@@ -102027,13 +102025,13 @@ catalog:
           ns: http://csrc.nist.gov/ns/rmf
           value: organization
         - name: tx_privacy_baseline
-          ns: http://dir.texas.gov/ns/oscal
+          ns: http://txcc.texas.gov/ns/oscal
           value: 'true'
         - name: tx_new_requirement
-          ns: http://dir.texas.gov/ns/oscal
+          ns: http://txcc.texas.gov/ns/oscal
           value: 'true'
         - name: tx_required_by
-          ns: http://dir.texas.gov/ns/oscal
+          ns: http://txcc.texas.gov/ns/oscal
           value: 2027-02-28
         links:
         - href: '#pm-5'
@@ -102213,10 +102211,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_privacy_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 'true'
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#27847491-5ce1-4f6a-a1e4-9e483782f0ef'
@@ -102402,10 +102400,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: organization
       - name: tx_privacy_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 'true'
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#27847491-5ce1-4f6a-a1e4-9e483782f0ef'
@@ -102967,10 +102965,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_privacy_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 'true'
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#27847491-5ce1-4f6a-a1e4-9e483782f0ef'
@@ -103276,10 +103274,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_privacy_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 'true'
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#482e4c99-9dc4-41ad-bba8-0f3f0032c1f8'
@@ -103502,13 +103500,13 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: organization
       - name: tx_privacy_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 'true'
       - name: tx_new_requirement
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 'true'
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2027-02-28
       links:
       - href: '#27847491-5ce1-4f6a-a1e4-9e483782f0ef'
@@ -104088,10 +104086,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_privacy_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 'true'
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#27847491-5ce1-4f6a-a1e4-9e483782f0ef'
@@ -104457,7 +104455,7 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: organization
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       - name: tamus_control_type
         ns: https://cyber.tamus.edu/ns/oscal
@@ -104746,7 +104744,7 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#ir-4'
@@ -106611,13 +106609,13 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_privacy_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 'true'
       - name: tx_new_requirement
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 'true'
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2027-02-28
       links:
       - href: '#27847491-5ce1-4f6a-a1e4-9e483782f0ef'
@@ -110170,10 +110168,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#c7ac44e8-10db-4b64-b2b9-9e32ec1efed0'
@@ -110618,10 +110616,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: organization
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-01-20
       - name: tamus_control_type
         ns: https://cyber.tamus.edu/ns/oscal
@@ -110850,10 +110848,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: organization
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-01-20
       - name: tamus_control_type
         ns: https://cyber.tamus.edu/ns/oscal
@@ -111576,10 +111574,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: organization
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#ac-2'
@@ -111635,7 +111633,7 @@ catalog:
             controlled by terminated individual.
       - id: ps-4_tx_smt
         name: tx_implementation
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         prose: User access authorization shall be appropriately modified or removed
           when the user’s employment or job responsibilities within the state agency
           change.
@@ -112134,10 +112132,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: organization
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-01-20
       links:
       - href: '#ac-2'
@@ -112187,7 +112185,7 @@ catalog:
             ps-05_odp.04 }}.'
       - id: ps-5_tx_smt
         name: tx_implementation
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         prose: User access authorization shall be appropriately modified or removed
           when the user’s employment or job responsibilities within the state agency
           change.
@@ -112369,13 +112367,13 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_privacy_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 'true'
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-01-20
       links:
       - href: '#ac-17'
@@ -112968,10 +112966,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-01-20
       links:
       - href: '#77faf0bc-c394-44ad-9154-bbac3b79c8ad'
@@ -113236,10 +113234,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: organization
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-01-20
       links:
       - href: '#pl-4'
@@ -113405,10 +113403,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: organization
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2024-11-18
       - name: tamus_control_type
         ns: https://cyber.tamus.edu/ns/oscal
@@ -117602,13 +117600,13 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_privacy_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 'true'
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#27847491-5ce1-4f6a-a1e4-9e483782f0ef'
@@ -118034,10 +118032,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: organization
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#628d22a1-6a11-4784-bc59-5cd9497b5445'
@@ -118120,10 +118118,10 @@ catalog:
             representative reviews and approves the security categorization decision.
       - id: ra-2_tx_smt
         name: tx_implementation
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         prose: State agencies are responsible for identifying and defining all information
           classification categories except the Confidential Information category,
-          as defined by 1 Texas Administrative Code Chapter 202, Subchapter A, and
+          as defined by 1 Texas Administrative Code Chapter 477, Subchapter A, and
           establishing the appropriate controls for each.
       - id: ra-2_tamus_smt
         name: tamus_implementation
@@ -118462,13 +118460,13 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_privacy_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 'true'
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#27847491-5ce1-4f6a-a1e4-9e483782f0ef'
@@ -118613,7 +118611,7 @@ catalog:
             system.'
       - id: ra-3_tx_smt
         name: tx_implementation
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         prose: The state agency shall perform and document risk assessments and make
           and document risk management decisions in compliance with 1 Texas Administrative
           Code Sections 477.75 and 477.77.
@@ -118874,10 +118872,10 @@ catalog:
           ns: http://csrc.nist.gov/ns/rmf
           value: 'true'
         - name: tx_baseline
-          ns: http://dir.texas.gov/ns/oscal
+          ns: http://txcc.texas.gov/ns/oscal
           value: LOW
         - name: tx_required_by
-          ns: http://dir.texas.gov/ns/oscal
+          ns: http://txcc.texas.gov/ns/oscal
           value: 2023-07-20
         links:
         - href: '#ra-3'
@@ -119568,10 +119566,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#8df72805-2e5c-4731-a73e-81db0f0318d0'
@@ -119698,7 +119696,7 @@ catalog:
             to readily update the vulnerabilities to be scanned.
       - id: ra-5_tx_smt
         name: tx_implementation
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         prose: The state organization scans for vulnerabilities in the information
           system at least annually or when significant new vulnerabilities potentially
           affecting the system are identified and reported.
@@ -120043,10 +120041,10 @@ catalog:
           ns: http://csrc.nist.gov/ns/rmf
           value: 'true'
         - name: tx_baseline
-          ns: http://dir.texas.gov/ns/oscal
+          ns: http://txcc.texas.gov/ns/oscal
           value: LOW
         - name: tx_required_by
-          ns: http://dir.texas.gov/ns/oscal
+          ns: http://txcc.texas.gov/ns/oscal
           value: 2024-11-18
         links:
         - href: '#ra-5'
@@ -121056,10 +121054,10 @@ catalog:
           ns: http://csrc.nist.gov/ns/rmf
           value: 'true'
         - name: tx_baseline
-          ns: http://dir.texas.gov/ns/oscal
+          ns: http://txcc.texas.gov/ns/oscal
           value: LOW
         - name: tx_required_by
-          ns: http://dir.texas.gov/ns/oscal
+          ns: http://txcc.texas.gov/ns/oscal
           value: 2024-11-18
         links:
         - href: '#ra-5'
@@ -121348,13 +121346,13 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_privacy_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 'true'
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#628d22a1-6a11-4784-bc59-5cd9497b5445'
@@ -122292,13 +122290,13 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_privacy_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 'true'
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#27847491-5ce1-4f6a-a1e4-9e483782f0ef'
@@ -122749,13 +122747,13 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_privacy_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 'true'
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#27847491-5ce1-4f6a-a1e4-9e483782f0ef'
@@ -123029,13 +123027,13 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_privacy_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 'true'
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#27847491-5ce1-4f6a-a1e4-9e483782f0ef'
@@ -123926,13 +123924,13 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_privacy_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 'true'
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#18e71fec-c6fd-475a-925a-5d8495cf8455'
@@ -124074,7 +124072,7 @@ catalog:
           prose: Acceptance criteria.
       - id: sa-4_tx_smt
         name: tx_implementation
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         prose: Each state agency entering into or renewing a contract with a vendor
           authorized to access, transmit, use, or store data for the agency shall
           include a provision in the contract requiring the vendor to meet the security
@@ -126459,10 +126457,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#e3cc0520-a366-4fc9-abc2-5272db7e3564'
@@ -127219,10 +127217,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#18e71fec-c6fd-475a-925a-5d8495cf8455'
@@ -132967,13 +132965,13 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_privacy_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 'true'
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#27847491-5ce1-4f6a-a1e4-9e483782f0ef'
@@ -133039,7 +133037,7 @@ catalog:
             {{ insert: param, sa-09_odp.02 }}.'
       - id: sa-9_tx_smt
         name: tx_implementation
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         prose: Information resources assigned from or shared between one state agency
           to another or from or between a state agency to a contractor or other third
           party shall be protected in accordance with the conditions imposed by the
@@ -134589,10 +134587,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: MODERATE
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#678e3d6c-150b-4393-aec5-6e3481eb1e00'
@@ -136053,13 +136051,13 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: MODERATE
       - name: tx_privacy_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 'true'
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#4452efc0-e79e-47b8-aa30-b54f3ef61c2f'
@@ -140879,9 +140877,9 @@ catalog:
         parts:
         - id: sa-15.13_smt
           name: statement
-          prose: Require the developer of the system or system component to minimize
-            the use of personally identifiable information in development and test
-            environments.
+          prose: 'Require the developer of the system, system component, or system
+            service to use {{ insert: param, sa-15.13_odp.01 }} to log {{ insert:
+            param, sa-15.13_odp.02 }} at {{ insert: param, sa-15.13_odp.03 }}.'
         - id: sa-15.13_gdn
           name: guidance
           prose: In support of better incident response and the ability to more quickly
@@ -140911,7 +140909,7 @@ catalog:
             ns: http://csrc.nist.gov/ns/rmf
             value: EXAMINE
           - name: label
-            value: SA-15(12)-Examine
+            value: SA-15(13)-Examine
             class: sp800-53a
           parts:
           - name: assessment-objects
@@ -143749,10 +143747,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#pl-2'
@@ -144433,7 +144431,7 @@ catalog:
             prose: 'organizational systems, system components, or system services
               achieve cyber resiliency through {{ insert: param, sa-24_odp.05 }};'
             links:
-            - href: '#ac-2_smt.a.5'
+            - href: '#sa-24_smt.a.5'
               rel: assessment-for
         - id: sa-24_obj.b
           name: assessment-objective
@@ -144451,7 +144449,7 @@ catalog:
             prose: selected cyber resiliency goals are implemented as part of an organizational
               risk management process of systems security engineering process;
             links:
-            - href: '#ac-2_smt.b'
+            - href: '#sa-24_smt.b'
               rel: assessment-for
           - id: sa-24_obj.b-2
             name: assessment-objective
@@ -144463,7 +144461,7 @@ catalog:
               an organizational risk management process of systems security engineering
               process;
             links:
-            - href: '#ac-2_smt.b'
+            - href: '#sa-24_smt.b'
               rel: assessment-for
           - id: sa-24_obj.b-3
             name: assessment-objective
@@ -144475,7 +144473,7 @@ catalog:
               an organizational risk management process of systems security engineering
               process;
             links:
-            - href: '#ac-2_smt.b'
+            - href: '#sa-24_smt.b'
               rel: assessment-for
           - id: sa-24_obj.b-4
             name: assessment-objective
@@ -144487,7 +144485,7 @@ catalog:
               as part of an organizational risk management process of systems security
               engineering process;
             links:
-            - href: '#ac-2_smt.b'
+            - href: '#sa-24_smt.b'
               rel: assessment-for
           - id: sa-24_obj.b-5
             name: assessment-objective
@@ -144499,8 +144497,70 @@ catalog:
               part of an organizational risk management process of systems security
               engineering process.
             links:
-            - href: '#ac-2_smt.b'
+            - href: '#sa-24_smt.b'
               rel: assessment-for
+          - id: sa-24_obj.b-6
+            name: assessment-objective
+            props:
+            - name: label
+              value: SA-24b.[06]
+              class: sp800-53a
+            prose: selected cyber resiliency goals are reviewed as part of an organizational
+              risk management process of systems security engineering process;
+            links:
+            - href: '#sa-24_smt.b'
+              rel: assessment-for
+          - id: sa-24_obj.b-7
+            name: assessment-objective
+            props:
+            - name: label
+              value: SA-24b.[07]
+              class: sp800-53a
+            prose: selected cyber resiliency objectives are reviewed as part of an
+              organizational risk management process of systems security engineering
+              process;
+            links:
+            - href: '#sa-24_smt.b'
+              rel: assessment-for
+          - id: sa-24_obj.b-8
+            name: assessment-objective
+            props:
+            - name: label
+              value: SA-24b.[08]
+              class: sp800-53a
+            prose: selected cyber resiliency techniques are reviewed as part of an
+              organizational risk management process of systems security engineering
+              process;
+            links:
+            - href: '#sa-24_smt.b'
+              rel: assessment-for
+          - id: sa-24_obj.b-9
+            name: assessment-objective
+            props:
+            - name: label
+              value: SA-24b.[09]
+              class: sp800-53a
+            prose: selected cyber resiliency implementation approaches are reviewed
+              as part of an organizational risk management process of systems security
+              engineering process;
+            links:
+            - href: '#sa-24_smt.b'
+              rel: assessment-for
+          - id: sa-24_obj.b-10
+            name: assessment-objective
+            props:
+            - name: label
+              value: SA-24b.[10]
+              class: sp800-53a
+            prose: selected cyber resiliency design principles are reviewed as part
+              of an organizational risk management process of systems security engineering
+              process.
+            links:
+            - href: '#sa-24_smt.b'
+              rel: assessment-for
+        links:
+        - href: '#sa-24_smt'
+          rel: assessment-for
       - id: sa-24_asm-examine
         name: assessment-method
         props:
@@ -144705,10 +144765,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#27847491-5ce1-4f6a-a1e4-9e483782f0ef'
@@ -146580,10 +146640,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: system
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#f5edfe51-d1f2-422e-9b27-5d0e90b49c72'
@@ -147323,10 +147383,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: system
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#27847491-5ce1-4f6a-a1e4-9e483782f0ef'
@@ -151565,10 +151625,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: system
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: MODERATE
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-01-20
       links:
       - href: '#678e3d6c-150b-4393-aec5-6e3481eb1e00'
@@ -151623,9 +151683,9 @@ catalog:
         prose: 'Protect the {{ insert: param, sc-08_odp }} of transmitted information.'
       - id: sc-8_tx_smt
         name: tx_implementation
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         prose: Confidential information that is transmitted over a public network
-          (e.g., the Internet) must be encrypted with, at minimum a 128-bit encryption
+          (e.g., the Internet) must be encrypted with, at minimum, a 128-bit encryption
           algorithm.
       - id: sc-8_gdn
         name: guidance
@@ -152923,10 +152983,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: system
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-01-20
       links:
       - href: '#678e3d6c-150b-4393-aec5-6e3481eb1e00'
@@ -153731,10 +153791,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: system
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#678e3d6c-150b-4393-aec5-6e3481eb1e00'
@@ -153820,7 +153880,7 @@ catalog:
             specified cryptographic use: {{ insert: param, sc-13_odp.02 }}.'
       - id: sc-13_tx_smt
         name: tx_implementation
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         parts:
         - id: sc-13_tx_smt.1
           name: item
@@ -154104,10 +154164,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: system
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#ac-21'
@@ -156398,10 +156458,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: system
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-01-20
       links:
       - href: '#678e3d6c-150b-4393-aec5-6e3481eb1e00'
@@ -156754,10 +156814,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: system
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-01-20
       links:
       - href: '#fe209006-bfd4-4033-a79a-9fee1adaf372'
@@ -156937,10 +156997,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: system
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-01-20
       links:
       - href: '#fe209006-bfd4-4033-a79a-9fee1adaf372'
@@ -162501,10 +162561,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-01-20
       links:
       - href: '#e3cc0520-a366-4fc9-abc2-5272db7e3564'
@@ -166580,13 +166640,13 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_privacy_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 'true'
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#27847491-5ce1-4f6a-a1e4-9e483782f0ef'
@@ -167028,10 +167088,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: organization
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-01-20
       links:
       - href: '#27847491-5ce1-4f6a-a1e4-9e483782f0ef'
@@ -168293,12 +168353,20 @@ catalog:
             parts:
             - id: si-2.7_obj.c-1
               name: assessment-objective
+              props:
+              - name: label
+                value: SI-02(07)c.[01]
+                class: sp800-53a
               prose: The actions (defined in [SI-02(07)b.](#si-2.7_smt.b)) are implemented
               links:
               - href: '#si-2.7_smt.c'
                 rel: assessment-for
             - id: si-2.7_obj.c-2
               name: assessment-objective
+              props:
+              - name: label
+                value: SI-02(07)c.[02]
+                class: sp800-53a
               prose: The implementation of actions is monitored for effectiveness.
               links:
               - href: '#si-2.7_smt.c'
@@ -168483,10 +168551,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: system
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#3dd249b0-f57d-44ba-a03e-c3eab1b835ff'
@@ -169809,10 +169877,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       - name: tamus_control_type
         ns: https://cyber.tamus.edu/ns/oscal
@@ -174318,10 +174386,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-01-20
       links:
       - href: '#155f941a-cba9-4afd-9ca6-5d040d697ba9'
@@ -177882,13 +177950,13 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: organization
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: MODERATE
       - name: tx_new_requirement
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 'true'
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2027-02-28
       links:
       - href: '#314e33cb-3681-4b50-a2a2-3fae9604accd'
@@ -178412,10 +178480,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: MODERATE
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#27847491-5ce1-4f6a-a1e4-9e483782f0ef'
@@ -179638,13 +179706,13 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: organization
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_privacy_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 'true'
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#e922fc50-b1f9-469f-92ef-ed7d9803611c'
@@ -185464,10 +185532,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#4ff10ed3-d8fe-4246-99e3-443045e27482'
@@ -185942,10 +186010,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#4ff10ed3-d8fe-4246-99e3-443045e27482'
@@ -186577,10 +186645,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#4ff10ed3-d8fe-4246-99e3-443045e27482'
@@ -188323,10 +188391,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#4ff10ed3-d8fe-4246-99e3-443045e27482'
@@ -189454,10 +189522,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#4ff10ed3-d8fe-4246-99e3-443045e27482'
@@ -190802,10 +190870,10 @@ catalog:
         ns: http://csrc.nist.gov/ns/rmf
         value: 'true'
       - name: tx_baseline
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: LOW
       - name: tx_required_by
-        ns: http://dir.texas.gov/ns/oscal
+        ns: http://txcc.texas.gov/ns/oscal
         value: 2023-07-20
       links:
       - href: '#mp-6'
@@ -192446,12 +192514,12 @@ catalog:
       rlinks:
       - href: https://statutes.capitol.texas.gov/Docs/GV/htm/GV.2054.htm#2054.068
     - uuid: ac9a50f4-69d8-4309-9d60-f88cc6352970
-      title: Tex. Gov't Code Sec. 2054.1125
+      title: Tex. Gov't Code Sec. 2063.302
       citation:
-        text: Texas Government Code Section 2054.1125, Security Breach Notification
-          by State Agency
+        text: Texas Government Code Section 2063.302, Cybersecurity Incident Notification
+          by State Agency or Local Government
       rlinks:
-      - href: https://statutes.capitol.texas.gov/Docs/GV/htm/GV.2054.htm#2054.1125
+      - href: https://statutes.capitol.texas.gov/Docs/GV/htm/GV.2063.htm#2063.302
     - uuid: c3690af5-3560-4152-9eeb-4df1918105a3
       title: Tex. Gov't Code Sec. 2063.403
       citation:
@@ -192505,13 +192573,13 @@ catalog:
         text: Texas Government Code Section 2063.103, Cybersecurity Training Required
       rlinks:
       - href: https://statutes.capitol.texas.gov/Docs/GV/htm/GV.2063.htm#2063.103
-    - uuid: 61919092-3ef9-489b-b23e-277a0203df2f
-      title: Tex. Gov't Code Sec. 2063.104
+    - uuid: d04f1ad2-491b-4af4-99bf-58ae3d939ce4
+      title: Tex. Gov't Code Sec. 2054.5191
       citation:
-        text: 'Texas Government Code Section 2063.104, Cybersecurity Training Required:
-          Certain State Contractors'
+        text: 'Texas Government Code Section 2054.5191, Cybersecurity Training Required:
+          Certain Employees and Officials'
       rlinks:
-      - href: https://statutes.capitol.texas.gov/Docs/GV/htm/GV.2063.htm#2063.104
+      - href: https://statutes.capitol.texas.gov/Docs/GV/htm/GV.2054.htm#2054.5191
     - uuid: 93e79b7a-bea9-4b7b-ba90-389e0a5215e3
       title: Tex. Gov't Code Sec. 2063.303
       citation:
